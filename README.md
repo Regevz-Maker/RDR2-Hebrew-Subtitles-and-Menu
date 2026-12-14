@@ -42,3 +42,4 @@ String replacement - strings.gxt2 Contains Example:
     0882_A_M_M_CIV_POOR_BLACK_AGGRESSIVE_02B = ~z~.םש ותוא קיזחמ התא
     0926_AMD = .םיפי'צ גוז רחב
     0x0000F96B = ~z~!ץ
+![Screenshot](./images/screenshot.png)
